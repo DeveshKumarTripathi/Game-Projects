@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+#heading{
+    margin-top: 30px;
+    font-size: 40px;
+}
+.heading{
+    height: 50px;
+}
+body{
+    background-color: #4C5760;
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+    padding: 20px;
+
+}
+.container{
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.game{
+    height: 60vh;
+    width: 60vh;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vh;
+}
+.box{
+    height: 18vh;
+    width: 18vh;
+    border-radius: 12px;
+    border: 2px solid #191913;
+    font-size: 8vh;
+    color: #3E3F29;
+    background-color: #fdf6b2;
+    cursor:grab;
+    transition: all 0.2s ease;
+
+}
+.box:hover {
+    background-color: #fce38a;
+    transform: scale(1.05);
+}
+#reset{
+    height: 40px;
+    width: 120px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    background-color: black;
+    color: white;
+    cursor: grab;
+    margin-top: 10px;
+    transition: 0.2s;
+}
+#reset:hover{
+    background-color: black;
+    transform: scale(1.1);
+}
+.reset{
+    margin-top: 6px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+.msg{
+    color: #ffffc7;
+    font-size: 30px;
+}
+.message{
+    margin-top: 20px;
+    height: auto;
+    padding: 15px;
+    background-color: #191913;
+    color: #ffffc7;
+    font-size: 24px;
+    font-weight: bold;
+    border-radius: 10px;
+    display: inline-block;
+    transition: 0.3s ease-in-out;
+}
+.hide{
+    display: none;
+}

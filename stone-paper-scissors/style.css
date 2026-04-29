@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+}
+body {
+    background-color: #f0f4f8;
+}
+h1{
+    background-color: #081b31;
+    color: #ffff;
+    height: 5rem;
+    line-height: 5rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+.choice{
+    height: 165px;
+    width: 165px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.2s, background-color 0.2s;
+}
+.choice:hover{
+    cursor: pointer;
+    background-color: black;
+    transform: scale(1.1);
+    background-color: #333;
+}
+img{
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    transition: transform 0.2s;
+}
+.name{
+    
+}
+.choices{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    margin-top: 4.5rem;
+    
+}
+.scoreBoard{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    margin-top: 3rem;
+    gap: 2.5rem;
+}
+.score-lebel {
+    font-size: 2rem; 
+    color: #666;
+    /* margin-bottom: 1rem;  */
+}
+#userScore, #compScore{
+    font-size: 4rem;
+    color: #081b31; 
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+.msgContainer{
+    margin-top: 4rem;
+}
+#msg{
+    background-color: #081b31;
+    color: #fff;
+    font-size: 2rem;
+    display: inline-block;
+    padding: 1rem;
+    border: 3px solid #052e5d;
+    border-radius: 1rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
